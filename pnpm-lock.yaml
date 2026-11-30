@@ -186,7 +186,7 @@ importers:
   .:
     dependencies:
       '@fastify/http-proxy':
-        specifier: ^11.7.1
+        specifier: ^11.0.0
         version: 11.7.1
       '@nebula-services/bare-server-node':
         specifier: ^2.0.4
@@ -300,8 +300,8 @@ packages:
   '@fastify/http-proxy@11.7.1':
     resolution: {integrity: sha512-auny9b6ezcQg1b3UuZJ9Y8GG1vscgDnCU97755EWN1vbGfBtvE0UTkdcjMIg2fP7Fn+VERRIZiBSEXpGh4JeCw==}
 
-  '@fastify/reply-from@12.9.1':
-    resolution: {integrity: sha512-hUM97W/zwETR8je0iqNyv6aJ/9AyhWC5A35wjg98f32C1U2/xHfjMV7U9H4dzz9L99lz1YJvQ/KuslqY2hQPGw==}
+  '@fastify/reply-from@12.9.2':
+    resolution: {integrity: sha512-RlfpVfsjvCbOc2kKPgxflLYKl5SYeiKIoM8n936ufTW3dnQkCXBAF9nhQ98/PR8COmD8psmxEucv54EA6YYaGA==}
 
   '@mercuryworkshop/bare-mux@2.1.9':
     resolution: {integrity: sha512-fiOqWm3VP0Bl8T+0l+qnb7ab9zO+PpKVbtJvOnMsefUv6kWIaoDtqyr9hd/t4gA8oBwgtyZVqIwO2J9nKY9ylw==}
@@ -708,8 +708,8 @@ packages:
   wrappy@1.0.2:
     resolution: {integrity: sha512-l4Sp/DRseor9wL6EvV2+TuQn63dMkPjZ/sp9XkghTEbV9KlPS1xUsZ3u7/IQO4wxtcFB4bgpQPRcR3QCvezPcQ==}
 
-  ws@8.23.0:
-    resolution: {integrity: sha512-wCkmX8QMOrKjgO8HW2WyDbTSGeqkocxgDzS9iR79rEAexty6/2qzilx3Ag8Tqf9ykop3irLKle0MtVn5qjVnoQ==}
+  ws@8.23.1:
+    resolution: {integrity: sha512-1rzWDSN0NOi3tpwgHsQExjWRoKUGtjCkJ2gZRaaRtzhYLboMytOI9pj9PU7yCgY37auqdd4OyLofZDbkeuZmPA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -769,15 +769,15 @@ snapshots:
 
   '@fastify/http-proxy@11.7.1':
     dependencies:
-      '@fastify/reply-from': 12.9.1
+      '@fastify/reply-from': 12.9.2
       fast-querystring: 1.1.2
       fastify-plugin: 6.0.1
-      ws: 8.23.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@fastify/reply-from@12.9.1':
+  '@fastify/reply-from@12.9.2':
     dependencies:
       '@fastify/error': 4.3.0
       end-of-stream: 1.4.5
@@ -797,7 +797,7 @@ snapshots:
       http-errors: 2.0.1
       ipaddr.js: 2.5.0
       source-map-support: 0.5.21
-      ws: 8.23.0
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -1209,4 +1209,4 @@ snapshots:
 
   wrappy@1.0.2: {}
 
-  ws@8.23.0: {}
+  ws@8.23.1: {}
